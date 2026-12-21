@@ -34,6 +34,7 @@ attention_weights = softmax(scores)
 # Step C: Attention Weights को Value (V) से गुणा करना
 output = attention_weights @ V
 
+
 # ==========================================
 # रिजल्ट प्रिंट करके देखें:
 # ==========================================
