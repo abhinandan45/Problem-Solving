@@ -6,7 +6,6 @@ sp = sen.split()
 
 freq = {}
 
-
 for  i in sp:
     if i not in freq:
         freq[i] = 1
